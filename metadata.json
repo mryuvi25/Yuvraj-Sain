@@ -1,0 +1,6 @@
+{
+  "name": "Choudhary Mobile Point Maroth",
+  "description": "Mobile Phone Repair Shop at Main Bus Stand Maroth, Nawa, Rajasthan 341507. Open daily 7:00 AM – 11:00 PM. Call +91 94149 85601 or enquire on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
